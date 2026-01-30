@@ -1,5 +1,5 @@
 # Dólar hoje
-App simples que bsuca o valor do dólar atualizado na API awesomeapi
+App simples que busca o valor do dólar atualizado na API awesomeapi
 
 ## Tecnologias
 - HTML
